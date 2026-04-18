@@ -466,4 +466,5 @@ def logout():
 
 if __name__ == '__main__':
     init_csv()
-    app.run(host='0.0.0.0', debug=True)
+    # port=5001 bypasses the macOS Port 5000 conflict
+    app.run(host='0.0.0.0', port=5001, debug=True)
